@@ -1,0 +1,7 @@
+import pandas as pd
+
+invectory_data = : [
+    'item_name': ['Michel Jackson record', 'The Beatles record', 'Tamagothchis', 'Accessories'],
+    'category' : ['Records', 'Vertal pets']
+]
+    
